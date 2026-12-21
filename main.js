@@ -432,6 +432,17 @@ class Bluesound extends utils.Adapter {
                         this.log.info(`PlaylistToggle: ${playlistToggle}`);
                         this.setState(id, true, true);
                         break;
+                    case 'clearplaylist':
+                        apiClient
+                            .get('/Clear')
+                            .then(() => {
+                                this.setState(id, true, true);
+                            })
+                            .catch(err => {
+                                this.log.error(`Could not clear playlist, Status code ${err}`);
+                            });
+                        await this.readPlayerStatus();
+                        break;
                     case 'backward':
                         apiClient
                             .get('/Back')

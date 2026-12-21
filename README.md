@@ -102,6 +102,7 @@ The contents of the current playlist is available in the object _'info.playlist'
 
 ### **WORK IN PROGRESS**
 
+- (Uwe Nagel) Add control.clearplaylist
 - (Uwe Nagel) Fix issue #236 (Cope with empty playlist)
 - (dependabot) Bump semver to 6.3.2
 - (dependabot) Bump axios to 1.22.0

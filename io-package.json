@@ -753,6 +753,23 @@
             "native": {}
         },
         {
+            "_id": "control.clearplaylist",
+            "type": "state",
+            "common": {
+                "name": {
+                    "en": "Clear Playlist",
+                    "de": "Playlist leeren"
+                },
+                "type": "boolean",
+                "role": "button",
+                "read": false,
+                "write": true,
+                "def": true,
+                "desc": "Clear Playlist"
+            },
+            "native": {}
+        },
+        {
             "_id": "control.volume",
             "type": "state",
             "common": {
