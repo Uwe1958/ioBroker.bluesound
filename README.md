@@ -40,6 +40,7 @@ The following functions are implemented:
 - Shuffle Playlist (triggered by setting _'control.shuffle'_ to true, toggle mode)
 - Playlist forward (triggered by setting _'control.forward'_ to true)
 - Playlist backward (triggered by setting _'control.backward'_ to true)
+- Playlist clear (triggered by setting _'control.clearplaylist'_ to true)
 
 Library browsing for LocalMusic is added. A dynamic menu list is available in _'info.list'_. This object should be set as the 'Object ID' for a json-table to visualize the current menu. The object _'control.command'_ is used to pass the next command to the player. It is updated by defining it as the 'Selected ID' of that table. The table header itself is updated by using _'info.listheader'_ via object binding for the first headers' name. For better visualization only the first header should be shown and its width should be set to 100%.
 
