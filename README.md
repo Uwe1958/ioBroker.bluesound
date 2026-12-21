@@ -102,6 +102,13 @@ The contents of the current playlist is available in the object _'info.playlist'
 
 ### **WORK IN PROGRESS**
 
+- (Uwe Nagel) Fix issue #236 (Cope with empty playlist)
+- (dependabot) Bump semver to 6.3.2
+- (dependabot) Bump axios to 1.22.0
+- (dependabot) Bump @tsconfig/node22 to 22.0.7
+- (dependabot) Bump @types/node to 22.20.7
+- (dependabot) Bump node-forge to 1.4.4
+- (dependabot) Bump cross-spawn to 7.1.2
 - (Uwe Nagel) Update @iobroker/testing to 6.3.4
 - (Uwe Nagel) Fix issues detected by repository checker
 - (dependabot) Bump node-forge to 1.4.3

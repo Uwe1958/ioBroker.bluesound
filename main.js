@@ -805,23 +805,28 @@ class Bluesound extends utils.Adapter {
                             }
                             myHtml += '</table></div></body>';
                         } else {
-                            const objSong = result.playlist.song;
-                            entry = {
-                                id: `${objSong.title == curTitle ? -1 : parseInt(objSong.id)}`,
-                                title: `${objSong.title}`,
-                                artist: `${objSong.art}`,
-                                image: `${objSong.image}`,
-                            };
-                            myArr.push(entry);
-                            myHtml += `<tr><td rowspan="2"><img src="http://${ip}:11000${objSong.image}"</td>`;
-                            if (parseInt(entry.id) == -1) {
-                                myHtml += `<td class="current">${objSong.title}</td>`;
+                            if (!result?.playlist?.song) {
+                                myArr = [];
+                                myHtml = '';
                             } else {
-                                myHtml += `<td class="title">${objSong.title}</td>`;
-                            }
-                            myHtml += `</tr>
+                                const objSong = result.playlist.song;
+                                entry = {
+                                    id: `${objSong.title == curTitle ? -1 : parseInt(objSong.id)}`,
+                                    title: `${objSong.title}`,
+                                    artist: `${objSong.art}`,
+                                    image: `${objSong.image}`,
+                                };
+                                myArr.push(entry);
+                                myHtml += `<tr><td rowspan="2"><img src="http://${ip}:11000${objSong.image}"</td>`;
+                                if (parseInt(entry.id) == -1) {
+                                    myHtml += `<td class="current">${objSong.title}</td>`;
+                                } else {
+                                    myHtml += `<td class="title">${objSong.title}</td>`;
+                                }
+                                myHtml += `</tr>
                                   <tr><td class="artist">${objSong.art}</td></tr>`;
-                            myHtml += '</table></div></body>';
+                                myHtml += '</table></div></body>';
+                            }
                         }
                     }
                     this.setState('info.playlist', JSON.stringify(myArr), true);
